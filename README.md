@@ -10,12 +10,11 @@ Identitas Kelompok
 | Komponen | Isian |
 |---|---|
 | Nomor Kelompok | 1 |
-| Nama Kelompok | [isi nama kelompok] |
-| Ketua Kelompok | [isi nama ketua] |
-| Anggota | Harshanda — [isi nama lengkap dan NIM] |
-| Anggota | Daffie — [isi nama lengkap dan NIM] |
-| Anggota | Fadhel — [isi nama lengkap dan NIM] |
-| Repository GitHub | [tempel tautan repository] |
+| Nama Kelompok |
+| Anggota | Harshanda — [12550122162] |
+| Anggota | Daffie — [12550112126] |
+| Anggota | Fadhel — [12550112172] |
+| Repository GitHub | [] |
 
 > Lengkapi nama lengkap, NIM, nama kelompok, ketua, dan tautan GitHub sebelum pengumpulan.
 
